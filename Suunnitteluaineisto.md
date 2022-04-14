@@ -116,6 +116,9 @@ Seuranta ja vahingoista oppiminen
 
 ***
 
+### Muuta
+<br/>
+
 1. TAUSTA 
 Projekti toteutetaan koska työkaluja on hävinnyt lainauksien jälkeen, eikä työkalulainauksia ole onnistuttu seuraamaan. Projekti toteutetaan jotta työkalujen hävikki saadaan poistettua ja lainaustilanne järkeistettyä. Lainauspalvelu tulee käyttöön Rasekossa niille puolille joissa työkaluja on lainattu opiskelijoille. 
 
